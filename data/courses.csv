@@ -1,0 +1,4 @@
+﻿course_id,course_name,category,mandatory,due_date,target_completion_pct,description
+C001,Information Security,Compliance,True,2026-08-22,90,"Mandatory awareness training on information security, phishing, passwords and safe handling of company information."
+C002,Code of Conduct,Compliance,True,2026-09-05,90,"Mandatory training covering ethical conduct, conflicts of interest, reporting channels and workplace responsibilities."
+C003,Excel Advanced,Professional Development,False,2026-09-30,70,"Optional development course covering advanced formulas, data analysis and productivity techniques in Excel."

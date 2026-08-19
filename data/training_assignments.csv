@@ -1,0 +1,121 @@
+﻿employee_id,employee_name,department_name,course_id,course_name,mandatory,status,due_date,completion_date
+E001,Ana Luna,Sales,C001,Information Security,True,Pending,2026-08-22,
+E001,Ana Luna,Sales,C002,Code of Conduct,True,Pending,2026-09-05,
+E001,Ana Luna,Sales,C003,Excel Advanced,False,Pending,2026-09-30,
+E002,Luis Reyes,Sales,C001,Information Security,True,Pending,2026-08-22,
+E002,Luis Reyes,Sales,C002,Code of Conduct,True,Pending,2026-09-05,
+E002,Luis Reyes,Sales,C003,Excel Advanced,False,Pending,2026-09-30,
+E003,Sofía Castro,Sales,C001,Information Security,True,Pending,2026-08-22,
+E003,Sofía Castro,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-07
+E003,Sofía Castro,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-06
+E004,Diego Navarro,Sales,C001,Information Security,True,Pending,2026-08-22,
+E004,Diego Navarro,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-04
+E004,Diego Navarro,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-03
+E005,María Ortega,Sales,C001,Information Security,True,Completed,2026-08-22,2026-08-02
+E005,María Ortega,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-01
+E005,María Ortega,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-07-31
+E006,Jorge Ríos,Sales,C001,Information Security,True,Completed,2026-08-22,2026-07-30
+E006,Jorge Ríos,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-18
+E006,Jorge Ríos,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-17
+E007,Fernanda Molina,Sales,C001,Information Security,True,Completed,2026-08-22,2026-08-16
+E007,Fernanda Molina,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-15
+E007,Fernanda Molina,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-14
+E008,Carlos Campos,Sales,C001,Information Security,True,Completed,2026-08-22,2026-08-13
+E008,Carlos Campos,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-12
+E008,Carlos Campos,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-11
+E009,Elena Vargas,Sales,C001,Information Security,True,Completed,2026-08-22,2026-08-10
+E009,Elena Vargas,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-09
+E009,Elena Vargas,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-08
+E010,Miguel Soto,Sales,C001,Information Security,True,Completed,2026-08-22,2026-08-07
+E010,Miguel Soto,Sales,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-06
+E010,Miguel Soto,Sales,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-05
+E011,Paola Pérez,Finance,C001,Information Security,True,Pending,2026-08-22,
+E011,Paola Pérez,Finance,C002,Code of Conduct,True,Pending,2026-09-05,
+E011,Paola Pérez,Finance,C003,Excel Advanced,False,Pending,2026-09-30,
+E012,Andrés Cruz,Finance,C001,Information Security,True,Pending,2026-08-22,
+E012,Andrés Cruz,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-07-31
+E012,Andrés Cruz,Finance,C003,Excel Advanced,False,Pending,2026-09-30,
+E013,Lucía Flores,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-18
+E013,Lucía Flores,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-17
+E013,Lucía Flores,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-16
+E014,Daniel León,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-15
+E014,Daniel León,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-14
+E014,Daniel León,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-13
+E015,Valeria Silva,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-12
+E015,Valeria Silva,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-11
+E015,Valeria Silva,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-10
+E016,Raúl Núñez,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-09
+E016,Raúl Núñez,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-08
+E016,Raúl Núñez,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-07
+E017,Gabriela Mora,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-06
+E017,Gabriela Mora,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-05
+E017,Gabriela Mora,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-04
+E018,Héctor Cortés,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-03
+E018,Héctor Cortés,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-02
+E018,Héctor Cortés,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-01
+E019,Natalia Pineda,Finance,C001,Information Security,True,Completed,2026-08-22,2026-07-31
+E019,Natalia Pineda,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-07-30
+E019,Natalia Pineda,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-18
+E020,Iván Bravo,Finance,C001,Information Security,True,Completed,2026-08-22,2026-08-17
+E020,Iván Bravo,Finance,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-16
+E020,Iván Bravo,Finance,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-15
+E021,Camila Mejía,HR,C001,Information Security,True,Pending,2026-08-22,
+E021,Camila Mejía,HR,C002,Code of Conduct,True,Pending,2026-09-05,
+E021,Camila Mejía,HR,C003,Excel Advanced,False,Pending,2026-09-30,
+E022,Óscar Ibarra,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-11
+E022,Óscar Ibarra,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-10
+E022,Óscar Ibarra,HR,C003,Excel Advanced,False,Pending,2026-09-30,
+E023,Renata Acosta,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-08
+E023,Renata Acosta,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-07
+E023,Renata Acosta,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-06
+E024,Pablo Fuentes,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-05
+E024,Pablo Fuentes,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-04
+E024,Pablo Fuentes,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-03
+E025,Andrea Cano,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-02
+E025,Andrea Cano,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-01
+E025,Andrea Cano,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-07-31
+E026,Emilio Valdés,HR,C001,Information Security,True,Completed,2026-08-22,2026-07-30
+E026,Emilio Valdés,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-18
+E026,Emilio Valdés,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-17
+E027,Claudia Rocha,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-16
+E027,Claudia Rocha,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-15
+E027,Claudia Rocha,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-14
+E028,Sergio Santos,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-13
+E028,Sergio Santos,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-12
+E028,Sergio Santos,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-11
+E029,Mónica Trejo,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-10
+E029,Mónica Trejo,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-09
+E029,Mónica Trejo,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-08
+E030,Arturo Lozano,HR,C001,Information Security,True,Completed,2026-08-22,2026-08-07
+E030,Arturo Lozano,HR,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-06
+E030,Arturo Lozano,HR,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-05
+E031,Diana Miranda,Operations,C001,Information Security,True,Pending,2026-08-22,
+E031,Diana Miranda,Operations,C002,Code of Conduct,True,Pending,2026-09-05,
+E031,Diana Miranda,Operations,C003,Excel Advanced,False,Pending,2026-09-30,
+E032,Felipe Arias,Operations,C001,Information Security,True,Pending,2026-08-22,
+E032,Felipe Arias,Operations,C002,Code of Conduct,True,Pending,2026-09-05,
+E032,Felipe Arias,Operations,C003,Excel Advanced,False,Pending,2026-09-30,
+E033,Isabel Cervantes,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-18
+E033,Isabel Cervantes,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-17
+E033,Isabel Cervantes,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-16
+E034,Rodrigo Guzmán,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-15
+E034,Rodrigo Guzmán,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-14
+E034,Rodrigo Guzmán,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-13
+E035,Teresa Peña,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-12
+E035,Teresa Peña,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-11
+E035,Teresa Peña,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-10
+E036,Manuel Esquivel,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-09
+E036,Manuel Esquivel,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-08
+E036,Manuel Esquivel,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-07
+E037,Alejandra Tapia,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-06
+E037,Alejandra Tapia,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-05
+E037,Alejandra Tapia,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-04
+E038,Bruno Carrillo,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-03
+E038,Bruno Carrillo,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-02
+E038,Bruno Carrillo,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-01
+E039,Patricia Vera,Operations,C001,Information Security,True,Completed,2026-08-22,2026-07-31
+E039,Patricia Vera,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-07-30
+E039,Patricia Vera,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-18
+E040,Ernesto Solís,Operations,C001,Information Security,True,Completed,2026-08-22,2026-08-17
+E040,Ernesto Solís,Operations,C002,Code of Conduct,True,Completed,2026-09-05,2026-08-16
+E040,Ernesto Solís,Operations,C003,Excel Advanced,False,Completed,2026-09-30,2026-08-15
